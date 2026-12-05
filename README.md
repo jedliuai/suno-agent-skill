@@ -192,3 +192,9 @@ suno credits
 See [LICENSE](LICENSE).
 
 This repository bundles source derived from the upstream `suno-cli` project. Check upstream licensing and terms before redistribution or commercial use.
+
+---
+
+<!-- jedliuai-footer -->
+Maintained by [Jed Liu](https://jedliuai.com/) — rebuilding work, life and creativity with AI.<br />
+More tools and tutorials: [jedliuai.com](https://jedliuai.com/)
