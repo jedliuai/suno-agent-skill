@@ -196,5 +196,5 @@ This repository bundles source derived from the upstream `suno-cli` project. Che
 ---
 
 <!-- jedliuai-footer -->
-Maintained by [Jed Liu](https://jedliuai.com/) — rebuilding work, life and creativity with AI.<br />
-More tools and tutorials: [jedliuai.com](https://jedliuai.com/)
+Maintained by **[Jed Liu](https://jedliuai.com/)** (杰德Jed) — rebuilding work, life and creativity with AI.<br />
+[All open-source projects](https://jedliuai.com/open-source/) · [GitHub](https://github.com/jedliuai) · [YouTube](https://www.youtube.com/@jedliuai)
